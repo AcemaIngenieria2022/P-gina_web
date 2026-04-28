@@ -1,0 +1,62 @@
+.faq-section {
+  background-color: #dbdbdb; /* Gris de fondo según la imagen */
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Dos columnas */
+  gap: 25px 40px; /* Espaciado horizontal y vertical */
+  max-width: 1000px;
+  width: 100%;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  padding: 15px 30px;
+  border-radius: 50px; /* Hace la forma de pastilla perfecta */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.faq-text {
+  color: #3b6695; /* Azul específico de la imagen */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-right: 15px;
+}
+
+.faq-icon {
+  color: #3b6695;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0; /* Evita que el icono se aplaste */
+}
+
+/* Responsivo para móviles */
+@media (max-width: 768px) {
+  .faq-grid {
+    grid-template-columns: 1fr; /* Una sola columna en celulares */
+  }
+  
+  .faq-item {
+    padding: 12px 20px;
+  }
+  
+  .faq-text {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,114 @@
+/* RESET (evita espacios raros globales) */
+* {
+  box-sizing: border-box;
+}
+
+/* SECCIÓN */
+.proyectos-section {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+}
+
+/* CONTENEDOR */
+.proyectos-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* TÍTULO */
+.proyectos-header {
+  color: #43a047;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  align-items: start; /* 🔥 evita que todas crezcan */
+}
+
+/* CARD */
+.proyecto-card {
+  background-color: #ffffff;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  align-self: start;
+  padding: 0; /* 🔥 sin espacios internos */
+}
+
+/* CONTENEDOR IMAGEN */
+.proyecto-img-wrapper {
+  width: 100%;
+  height: 250px;
+  margin: 0;
+  padding: 0;
+  line-height: 0; /* 🔥 elimina espacio fantasma */
+  overflow: hidden;
+}
+
+/* IMAGEN */
+.proyecto-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block; /* 🔥 clave */
+  margin: 0;
+  padding: 0;
+  transition: transform 0.5s ease;
+}
+
+/* TEXTO OCULTO */
+.proyecto-info {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 30px;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+/* HOVER */
+.proyecto-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  z-index: 2;
+}
+
+.proyecto-card:hover .proyecto-img-wrapper img {
+  transform: scale(1.05);
+}
+
+.proyecto-card:hover .proyecto-info {
+  max-height: 150px;
+  padding: 20px 30px;
+  opacity: 1;
+}
+
+/* TEXTO */
+.proyecto-info h3 {
+  color: #1a4a8e;
+  font-size: 20px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.proyecto-info p {
+  color: #1a4a8e;
+  font-size: 18px;
+  margin: 5px 0 0 0;
+  font-weight: 700;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .proyectos-header {
+    text-align: center;
+  }
+}

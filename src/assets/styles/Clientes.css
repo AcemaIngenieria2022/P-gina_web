@@ -1,0 +1,57 @@
+.clientes-section {
+  background-color: #f5f5f5; /* Fondo gris muy claro */
+  padding: 60px 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.clientes-title {
+  color: #2c5697; /* Azul corporativo que se ve en la imagen */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 50px;
+}
+
+.logos-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px; /* Espaciado entre los logos */
+  flex-wrap: wrap; /* Para que sea responsivo en móviles */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-item img {
+  max-height: 80px; /* Controla el tamaño uniforme de los logos */
+  width: auto;
+  filter: grayscale(0); /* Mantener colores originales */
+  transition: transform 0.3s ease;
+}
+
+.logo-item img:hover {
+  transform: scale(1.05); /* Efecto sutil al pasar el mouse */
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+  .logos-container {
+    gap: 40px;
+  }
+  
+  .clientes-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .logo-item img {
+    max-height: 45px;
+  }
+}
